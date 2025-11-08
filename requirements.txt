@@ -1,0 +1,13 @@
+# Basic ChromaDB dependencies
+chromadb>=0.4.22
+sentence-transformers>=2.3.0
+
+# For Parquet handling
+pandas>=2.0.0
+pyarrow>=14.0.0
+
+# For Spark examples (optional - install when needed)
+pyspark>=3.5.0
+
+# Utilities
+python-dateutil>=2.8.0
